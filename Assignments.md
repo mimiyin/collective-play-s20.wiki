@@ -1,3 +1,4 @@
 # Week 1:
    * Name, [title of absurd blog post](url), [title of sketch on glitch.com](url)
 * Aditya, [An absurd encounter at the LOC](https://sigri.me/blog/collective-play-assignment-1), [Quadtree traversal](https://glitch.com/~adityajain15-quadtree-traversal)
+* Na, [The Express Lanes at Whole Foods](https://www.nachen.info/itp-blog/the-express-lanes-at-whole-foods)
