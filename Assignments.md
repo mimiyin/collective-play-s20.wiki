@@ -5,3 +5,4 @@
 * Nok,[An absurd social situation](), [p5 sketch on glitch](https://glitch.com/~titanium-camelotia)
 * Tirta [The Long Walk](https://blog.tirtawr.com/2020/02/the-long-walk/), [Nothing To See Here](https://glitch.com/~tirtawr-nothing-to-see-here)
 * Christina, [Absurd Experience](http://www.cdacanay.com/itp-blog/2020/1/31/absurd-experience), [Lace Generator](https://glitch.com/~lace-generator)
+* Dan, [Fancy Carpet Tile](https://www.gigglingeye.com/fancy-carpet-tile/), [Flocking Variation](https://mire-opportunity.glitch.me/)
