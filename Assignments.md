@@ -7,3 +7,4 @@
 * Christina, [Absurd Experience](http://www.cdacanay.com/itp-blog/2020/1/31/absurd-experience), [Lace Generator](https://glitch.com/~lace-generator)
 * Dan, [Fancy Carpet Tile](https://www.gigglingeye.com/fancy-carpet-tile/), [Flocking Variation](https://mire-opportunity.glitch.me/)
 * Zeyao, [RideAid Checkout](https://github.com/zeyaoli/SPRING-2020-ITP/blob/master/Collective%20Play/Absurd%20Coversation%20at%20RideAid.md), [Grid](https://zeyaoli-grid-system-hw.glitch.me/)
+* Bilal [Dubai Rugby 7's](https://bsehgol.github.io/collectiveplay/), [Recursion with Cubes](https://glitch.com/~bsehgol-collectiveplay)
