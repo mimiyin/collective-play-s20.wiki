@@ -8,4 +8,4 @@
 * Dan, [Fancy Carpet Tile](https://www.gigglingeye.com/fancy-carpet-tile/), [Flocking Variation](https://mire-opportunity.glitch.me/)
 * Zeyao, [RideAid Checkout](https://github.com/zeyaoli/SPRING-2020-ITP/blob/master/Collective%20Play/Absurd%20Coversation%20at%20RideAid.md), [Grid](https://zeyaoli-grid-system-hw.glitch.me/)
 * Bilal [Dubai Rugby 7's](https://bsehgol.github.io/collectiveplay/), [Recursion with Cubes](https://glitch.com/~bsehgol-collectiveplay)
-* Sylvan [Stable Matching](https://squidgetx.github.io/2020/01/03/cp-1.html)
+* Sylvan [Stable Matching](https://squidgetx.github.io/2020/01/03/cp-1.html), [Browser HardSync Synth](https://squidgetx-hardsync.glitch.me/)
