@@ -12,3 +12,4 @@
 * Name [Automated Airport](https://www.atchareeya-j.com/post/hw1-immigration-automated-clearance-system), [AQI DataVisualization](https://aqi-datavis.glitch.me/)
 * Schuyler [Manufacturing the Absurd](https://lazordiak.github.io/classes/collectiveplay/absurd.html), [Autodraw](https://autodraw.glitch.me)
 * Emma, [TMI about my Relationship with my Mom](https://emogrime.com/collective-play/is-this-absurd), [Soft Rainbow Follows U](https://glitch.com/~eg-testing)
+* Vibert, [Quick Epiphany](https://www.notion.so/vibertthio/What-6611e3b3516e443b86900a9d16182b3f), [Melody Explorer](https://melody-explorer.glitch.me/), [source](https://glitch.com/~melody-explorer)
