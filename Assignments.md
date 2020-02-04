@@ -10,3 +10,4 @@
 * Bilal [Dubai Rugby 7's](https://bsehgol.github.io/collectiveplay/), [Recursion with Cubes](https://glitch.com/~bsehgol-collectiveplay)
 * Sylvan [Stable Matching](https://squidgetx.github.io/2020/01/03/cp-1.html), [Browser HardSync Synth](https://squidgetx-hardsync.glitch.me/)
 * Name [Automated Airport](https://www.atchareeya-j.com/post/hw1-immigration-automated-clearance-system), [AQI DataVisualization](https://aqi-datavis.glitch.me/)
+* Schuyler [Manufacturing the Absurd](https://lazordiak.github.io/classes/collectiveplay/absurd.html), [Autodraw](https://autodraw.glitch.me)
