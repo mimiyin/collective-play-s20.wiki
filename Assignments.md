@@ -11,3 +11,4 @@
 * Sylvan [Stable Matching](https://squidgetx.github.io/2020/01/03/cp-1.html), [Browser HardSync Synth](https://squidgetx-hardsync.glitch.me/)
 * Name [Automated Airport](https://www.atchareeya-j.com/post/hw1-immigration-automated-clearance-system), [AQI DataVisualization](https://aqi-datavis.glitch.me/)
 * Schuyler [Manufacturing the Absurd](https://lazordiak.github.io/classes/collectiveplay/absurd.html), [Autodraw](https://autodraw.glitch.me)
+* Emma, [TMI about my Relationship with my Mom](https://emogrime.com/collective-play/is-this-absurd), [Soft Rainbow Follows U](https://glitch.com/~eg-testing)
