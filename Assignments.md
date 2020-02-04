@@ -14,3 +14,4 @@
 * Emma, [TMI about my Relationship with my Mom](https://emogrime.com/collective-play/is-this-absurd), [Soft Rainbow Follows U](https://glitch.com/~eg-testing)
 * Vibert, [Quick Epiphany](https://www.notion.so/vibertthio/What-6611e3b3516e443b86900a9d16182b3f), [Melody Explorer](https://melody-explorer.glitch.me/), [source](https://glitch.com/~melody-explorer)
 * Ashwita, [Absurd Converstaion - Irony](https://wp.nyu.edu/ashwitapalekar/2020/02/04/absurd-conversation-about-being-two-faced/), [Seasons in P5.js](https://tin-song-mtcc9l73z.glitch.me/)
+* Emily, [There Are Others With Your Name](https://github.com/emilydidthis/collective-play-2020/blob/master/There%20Are%20Other%20People%20With%20Your%20Name.md), [Waves Sketch](https://waves-sketch.glitch.me/)
