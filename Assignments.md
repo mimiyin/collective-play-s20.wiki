@@ -1,17 +1,22 @@
-# Week 1:
+# Week 2: Hello Sockets
+   * Name, [title of sketch on glitch.com](url)
+
+***
+
+# Week 1: Absurdism, Hello Web Server, Hello Glitch.com
    * Name, [title of absurd blog post](url), [title of sketch on glitch.com](url)
-* Aditya, [An absurd encounter at the LOC](https://sigri.me/blog/collective-play-assignment-1), [Quadtree traversal](https://glitch.com/~adityajain15-quadtree-traversal)
-* Na, [The Express Lanes at Whole Foods](https://www.nachen.info/itp-blog/the-express-lanes-at-whole-foods), [sonnet-18](https://glitch.com/~sonnet-18)
-* Nok,[The restrooms](), [p5 sketch on glitch](https://glitch.com/~titanium-camelotia)
-* Tirta [The Long Walk](https://blog.tirtawr.com/2020/02/the-long-walk/), [Nothing To See Here](https://glitch.com/~tirtawr-nothing-to-see-here)
-* Christina, [Absurd Experience](http://www.cdacanay.com/itp-blog/2020/1/31/absurd-experience), [Lace Generator](https://glitch.com/~lace-generator)
-* Dan, [Fancy Carpet Tile](https://www.gigglingeye.com/fancy-carpet-tile/), [Flocking Variation](https://mire-opportunity.glitch.me/)
-* Zeyao, [RideAid Checkout](https://github.com/zeyaoli/SPRING-2020-ITP/blob/master/Collective%20Play/Absurd%20Coversation%20at%20RideAid.md), [Grid](https://zeyaoli-grid-system-hw.glitch.me/)
-* Bilal [Dubai Rugby 7's](https://bsehgol.github.io/collectiveplay/), [Recursion with Cubes](https://glitch.com/~bsehgol-collectiveplay)
-* Sylvan [Stable Matching](https://squidgetx.github.io/2020/01/03/cp-1.html), [Browser HardSync Synth](https://squidgetx-hardsync.glitch.me/)
-* Name [Automated Airport](https://www.atchareeya-j.com/post/hw1-immigration-automated-clearance-system), [AQI DataVisualization](https://aqi-datavis.glitch.me/)
-* Schuyler [Manufacturing the Absurd](https://lazordiak.github.io/classes/collectiveplay/absurd.html), [Autodraw](https://autodraw.glitch.me)
-* Emma, [TMI about my Relationship with my Mom](https://emogrime.com/collective-play/is-this-absurd), [Soft Rainbow Follows U](https://glitch.com/~eg-testing)
-* Vibert, [Quick Epiphany](https://www.notion.so/vibertthio/What-6611e3b3516e443b86900a9d16182b3f), [Melody Explorer](https://melody-explorer.glitch.me/), [source](https://glitch.com/~melody-explorer)
-* Ashwita, [Absurd Converstaion - Irony](https://wp.nyu.edu/ashwitapalekar/2020/02/04/absurd-conversation-about-being-two-faced/), [Seasons in P5.js](https://tin-song-mtcc9l73z.glitch.me/)
-* Emily, [There Are Others With Your Name](https://github.com/emilydidthis/collective-play-2020/blob/master/There%20Are%20Other%20People%20With%20Your%20Name.md), [Waves Sketch](https://waves-sketch.glitch.me/)
+   * Aditya, [An absurd encounter at the LOC](https://sigri.me/blog/collective-play-assignment-1), [Quadtree traversal](https://glitch.com/~adityajain15-quadtree-traversal)
+   * Na, [The Express Lanes at Whole Foods](https://www.nachen.info/itp-blog/the-express-lanes-at-whole-foods), [sonnet-18](https://glitch.com/~sonnet-18)
+   * Nok,[The restrooms](), [p5 sketch on glitch](https://glitch.com/~titanium-camelotia)
+   * Tirta [The Long Walk](https://blog.tirtawr.com/2020/02/the-long-walk/), [Nothing To See Here](https://glitch.com/~tirtawr-nothing-to-see-here)
+   * Christina, [Absurd Experience](http://www.cdacanay.com/itp-blog/2020/1/31/absurd-experience), [Lace Generator](https://glitch.com/~lace-generator)
+   * Dan, [Fancy Carpet Tile](https://www.gigglingeye.com/fancy-carpet-tile/), [Flocking Variation](https://mire-opportunity.glitch.me/)
+   * Zeyao, [RideAid Checkout](https://github.com/zeyaoli/SPRING-2020-ITP/blob/master/Collective%20Play/Absurd%20Coversation%20at%20RideAid.md), [Grid](https://zeyaoli-grid-system-hw.glitch.me/)
+   * Bilal [Dubai Rugby 7's](https://bsehgol.github.io/collectiveplay/), [Recursion with Cubes](https://glitch.com/~bsehgol-collectiveplay)
+   * Sylvan [Stable Matching](https://squidgetx.github.io/2020/01/03/cp-1.html), [Browser HardSync Synth](https://squidgetx-hardsync.glitch.me/)
+   * Name [Automated Airport](https://www.atchareeya-j.com/post/hw1-immigration-automated-clearance-system), [AQI DataVisualization](https://aqi-datavis.glitch.me/)
+   * Schuyler [Manufacturing the Absurd](https://lazordiak.github.io/classes/collectiveplay/absurd.html), [Autodraw](https://autodraw.glitch.me)
+   * Emma, [TMI about my Relationship with my Mom](https://emogrime.com/collective-play/is-this-absurd), [Soft Rainbow Follows U](https://glitch.com/~eg-testing)
+   * Vibert, [Quick Epiphany](https://www.notion.so/vibertthio/What-6611e3b3516e443b86900a9d16182b3f), [Melody Explorer](https://melody-explorer.glitch.me/), [source](https://glitch.com/~melody-explorer)
+   * Ashwita, [Absurd Converstaion - Irony](https://wp.nyu.edu/ashwitapalekar/2020/02/04/absurd-conversation-about-being-two-faced/), [Seasons in P5.js](https://tin-song-mtcc9l73z.glitch.me/)
+   * Emily, [There Are Others With Your Name](https://github.com/emilydidthis/collective-play-2020/blob/master/There%20Are%20Other%20People%20With%20Your%20Name.md), [Waves Sketch](https://waves-sketch.glitch.me/)
