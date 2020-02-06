@@ -1,5 +1,7 @@
 # Week 2: Hello Sockets
    * Name, [title of sketch on glitch.com](url)
+   * Sylvan, [choir colors](https://shine-skink-7qwnnxliee.glitch.me/)
+
 
 ***
 
