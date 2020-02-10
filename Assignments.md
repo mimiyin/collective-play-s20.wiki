@@ -6,6 +6,8 @@
    * Bilal, [Experimenting with Socket with ID's](https://bsehgol-collectiveplay-1.glitch.me)
    * Tirta, [Collective Circle](https://tirtawr-collective-circle.glitch.me)
    * Zeyao, [Guess the Rent](https://guess-the-rent.glitch.me/)
+   * Dan, [Long Distance High Five](https://dwfig-handtrack-sockets.glitch.me/)
+
 ***
 
 # Week 1: Absurdism, Hello Web Server, Hello Glitch.com
