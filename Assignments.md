@@ -3,7 +3,7 @@
    * Sylvan, [choir colors](https://shine-skink-7qwnnxliee.glitch.me/)
    * Vibert, [Collective FRAME](https://frm-filter.glitch.me/), [controller](https://frm-filter.glitch.me/control/)
 * Aditya, [A room of dots](https://glitch.com/~adityajain15-caucus)
-
+ * Bilal, [Experimenting with Socket with ID's](https://bsehgol-collectiveplay-1.glitch.me)
 
 ***
 
