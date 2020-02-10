@@ -5,6 +5,7 @@
    * Aditya, [A room of dots](https://glitch.com/~adityajain15-caucus) — Each player is assigned a dot (marked in pink, others in black). Players can move around using arrow keys 
    * Bilal, [Experimenting with Socket with ID's](https://bsehgol-collectiveplay-1.glitch.me)
    * Tirta, [Collective Circle](https://tirtawr-collective-circle.glitch.me)
+   * Zeyao, [Guess the Rent](https://guess-the-rent.glitch.me/)
 ***
 
 # Week 1: Absurdism, Hello Web Server, Hello Glitch.com
