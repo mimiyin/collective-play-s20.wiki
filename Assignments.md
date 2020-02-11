@@ -1,20 +1,20 @@
  # Week 2: Hello Sockets
-   * Schuyler himself! [little story](https://lil-story.glitch.me/)
+   * Schuyler himself! [little story](https://lil-story.glitch.me/) | [code](https://glitch.com/~lil-story)
    * Name, [title of sketch on glitch.com](url)
-   * Sylvan, [choir colors](https://shine-skink-7qwnnxliee.glitch.me/)
-   * Vibert, [Collective FRAME](https://frm-filter.glitch.me/), [controller](https://frm-filter.glitch.me/control/)
+   * Sylvan, [choir colors](https://shine-skink-7qwnnxliee.glitch.me/) | [code](https://glitch.com/~shine-skink-7qwnnxliee)
+   * Vibert, [Collective FRAME](https://frm-filter.glitch.me/), [controller](https://frm-filter.glitch.me/control/) | [code](https://glitch.com/~frm-filter/control)
    * Vibert, [Collective Listening](https://glitch.com/~collective-listening) — Everyone DJ together by voting which track to play. Majority is louder.
    * Aditya, [A room of dots](https://glitch.com/~adityajain15-caucus) — Each player is assigned a dot (marked in pink, others in black). Players can move around using arrow keys 
-   * Bilal, [Experimenting with Socket with ID's](https://bsehgol-collectiveplay-1.glitch.me)
-   * Tirta, [Collective Circle](https://tirtawr-collective-circle.glitch.me)
-   * Zeyao, [Guess the Rent](https://guess-the-rent.glitch.me/)
-   * Dan, [Long Distance High Five](https://dwfig-handtrack-sockets.glitch.me/)
+   * Bilal, [Experimenting with Socket with ID's](https://bsehgol-collectiveplay-1.glitch.me) | [code](https://glitch.com/~bsehgol-collectiveplay-1)
+   * Tirta, [Collective Circle](https://tirtawr-collective-circle.glitch.me) | [code](https://glitch.com/~tirtawr-collective-circle)
+   * Zeyao, [Guess the Rent](https://guess-the-rent.glitch.me/) | [code](https://glitch.com/~guess-the-rent)
+   * Dan, [Long Distance High Five](https://dwfig-handtrack-sockets.glitch.me/) | [code](https://glitch.com/~dwfig-handtrack-sockets)
    * Na, [Pipes](https://glitch.com/~bouncing-ball-mouse-pressed)
    * Paulami, [plus](https://glitch.com/~collected-devices-week-2)
    * Nok, [dots](https://glitch.com/~concrete-approach-jbiofceqlh)
    * Name, [flower](https://glitch.com/~hw-sockt-id-flower)
-   * Emma, [making rohrschach monsters together (click anywhere to start)](https://eg-project2.glitch.me/)
-* Christina, [sockets???](https://glitch.com/~c-dacanay-collectiveplay-sockets)
+   * Emma, [making rohrschach monsters together (click anywhere to start)](https://eg-project2.glitch.me/) |  [code](https://glitch.com/~eg-project2)
+   * Christina, [sockets???](https://glitch.com/~c-dacanay-collectiveplay-sockets)
 
 
 
