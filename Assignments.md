@@ -10,7 +10,7 @@
    * Zeyao, [Guess the Rent](https://guess-the-rent.glitch.me/)
    * Dan, [Long Distance High Five](https://dwfig-handtrack-sockets.glitch.me/)
    * Na, [Pipes](https://glitch.com/~bouncing-ball-mouse-pressed)
-   * Paulami, [n/a](https://glitch.com/@Paulami)
+   * Paulami, [plus](https://glitch.com/~collected-devices-week-2)
    * Nok, [dots](https://glitch.com/~concrete-approach-jbiofceqlh)
    * Name, [flower](https://glitch.com/~hw-sockt-id-flower)
 
