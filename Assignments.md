@@ -3,7 +3,7 @@
    * Name, [title of sketch on glitch.com](url)
    * Sylvan, [choir colors](https://shine-skink-7qwnnxliee.glitch.me/)
    * Vibert, [Collective FRAME](https://frm-filter.glitch.me/), [controller](https://frm-filter.glitch.me/control/)
-   * Vibert, [Collective Listening](https://glitch.com/~collective-listening)
+   * Vibert, [Collective Listening](https://glitch.com/~collective-listening) — Everyone DJ together by voting which track to play. Majority is louder.
    * Aditya, [A room of dots](https://glitch.com/~adityajain15-caucus) — Each player is assigned a dot (marked in pink, others in black). Players can move around using arrow keys 
    * Bilal, [Experimenting with Socket with ID's](https://bsehgol-collectiveplay-1.glitch.me)
    * Tirta, [Collective Circle](https://tirtawr-collective-circle.glitch.me)
