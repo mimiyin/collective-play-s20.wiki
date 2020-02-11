@@ -1,4 +1,5 @@
  # Week 2: Hello Sockets
+   * Schuyler himself! [little story](https://lil-story.glitch.me/)
    * Name, [title of sketch on glitch.com](url)
    * Sylvan, [choir colors](https://shine-skink-7qwnnxliee.glitch.me/)
    * Vibert, [Collective FRAME](https://frm-filter.glitch.me/), [controller](https://frm-filter.glitch.me/control/)
