@@ -30,7 +30,7 @@
    * Vibert, [Quick Epiphany](https://www.notion.so/vibertthio/What-6611e3b3516e443b86900a9d16182b3f), [Melody Explorer](https://melody-explorer.glitch.me/), [source](https://glitch.com/~melody-explorer)
    * Ashwita, [Absurd Converstaion - Irony](https://wp.nyu.edu/ashwitapalekar/2020/02/04/absurd-conversation-about-being-two-faced/), [Seasons in P5.js](https://tin-song-mtcc9l73z.glitch.me/)
    * Emily, [There Are Others With Your Name](https://github.com/emilydidthis/collective-play-2020/blob/master/There%20Are%20Other%20People%20With%20Your%20Name.md), [Waves Sketch](https://waves-sketch.glitch.me/)
-*Paulami, [] (), [haiku-sketch](https://glitch.com/~the-silly-haiku-generator)
+   * Paulami, [Absurd?] (https://github.com/Paulami/SPRING-2020-ITP/blob/3ab052a3d9ae79efd0eb5d6ab0ea40c24b414eb7/Collective%20Play/art%20&%20absurdity.md), [haiku-sketch](https://glitch.com/~the-silly-haiku-generator)
 
 ***
 
