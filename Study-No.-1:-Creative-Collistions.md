@@ -1,5 +1,7 @@
 Create a 5 minute creative collision for a group of 4+ people. Put it on glitch.com.
 
+The majority of the interaction should be about the people in the room (or outside the room). In other words, you don't need to have everything happen through the code. How does adding a layer of communication through devices add a twist to what's already going between people in the room?
+
 ### Questions to consider...
    * Does everyone contribute?
    * Do certain individuals dominate? Do you want to prevent that?
