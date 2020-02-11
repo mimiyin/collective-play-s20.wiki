@@ -2,10 +2,11 @@ Create a 5 minute creative collision for a group of 4+ people. Put it on glitch.
 
 ### Questions to consider...
    * Does everyone contribute?
+   * Do certain individuals dominate? Do you want to prevent that?
    * How do people make choices?
-   * Do people compromise? For what reason?
+   * Do people compromise? For what reasons?
       * Path of least resistance? Fear? Embarrassment? [Apathy](https://www.google.com/search?q=define+apathy&oq=define+apathy)? 
-   * Do certain individuals dominate?
+   * What are the opportunities for collision?
    * Does the group end up somewhere they couldn't have on their own? 
 
 ### Deliverables
