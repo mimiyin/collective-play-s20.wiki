@@ -1,4 +1,10 @@
- # Week 2: Hello Sockets
+# Week 3: Creative Collisions
+   * Names, [title of blog post](url), [title of sketch on glitch.com](url)
+* Aditya, Emma, Na, Paulami, [wormhole](https://www.nachen.info/itp-blog/creative-collision-wormhole), [code](https://glitch.com/~adityajain15-collective-play-study-1) 
+
+***
+
+# Week 2: Hello Sockets
    * Schuyler himself! [little story](https://lil-story.glitch.me/) | [code](https://glitch.com/~lil-story)
    * Name, [title of sketch on glitch.com](url)
    * Sylvan, [choir colors](https://shine-skink-7qwnnxliee.glitch.me/) | [code](https://glitch.com/~shine-skink-7qwnnxliee)
@@ -43,6 +49,4 @@
 
 ***
 
-# Week 3: Creative Collisions
-   * Names, [title of blog post](url), [title of sketch on glitch.com](url)
-* Aditya, Emma, Na, Paulami, [wormhole](https://www.nachen.info/itp-blog/creative-collision-wormhole), [code](https://glitch.com/~adityajain15-collective-play-study-1)
+
