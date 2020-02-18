@@ -3,7 +3,7 @@
 * Aditya, Emma, Na, Paulami, [wormhole](https://www.nachen.info/itp-blog/creative-collision-wormhole), [code](https://glitch.com/~adityajain15-collective-play-study-1) 
 * Ashwita, Sylvan, Zeyao, Daniel, [centrism](https://glitch.com/edit/#!/squidgetx-creative-collisions), [presentation](https://docs.google.com/presentation/d/1YPw_LK934Dylp1kw2tKnetjtnX1T5eI60911XAjFncs/edit?usp=sharing)
 * Vibert, Emily, Schulyer, Name, [Coin Collector 5001](https://glitch.com/~coin-collector-5001), [Server Diagram](https://imgur.com/a/vY95Ob9), [QR code](https://imgur.com/a/iecdK6K)
-* Tito, Christina, Nok, Bilal, [Add Em Up - Glitch](https://glitch.com/~tirtawr-add-em-up), [Add Em Up - Github](https://github.com/tirtawr/add-em-up)
+* Tito, Christina, Nok, Bilal, [Add Em Up - Glitch](https://www.youtube.com/watch?v=dQw4w9WgXcQ) [](https://glitch.com/~tirtawr-add-em-up), [Add Em Up - Github](https://github.com/tirtawr/add-em-up)
 ***
 
 # Week 2: Hello Sockets
