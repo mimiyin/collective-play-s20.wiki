@@ -1,6 +1,7 @@
 # Week 3: Creative Collisions
    * Names, [title of blog post](url), [title of sketch on glitch.com](url)
 * Aditya, Emma, Na, Paulami, [wormhole](https://www.nachen.info/itp-blog/creative-collision-wormhole), [code](https://glitch.com/~adityajain15-collective-play-study-1) 
+* Ashwita, Sylvan, Zeyao, Daniel, [centrism](https://glitch.com/edit/#!/squidgetx-creative-collisions)
 
 ***
 
