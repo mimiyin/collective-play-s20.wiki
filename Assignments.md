@@ -1,6 +1,6 @@
 # Week 5: Pairs
    * Names, [title of blog post](url), [title of project on glitch.com](url)
-   * Na and Aditya, [BLOGPOST](https://www.mikebloomberg.com/), [Meet Me in the Air](https://glitch.com/~adityajain15-dating-experience)
+   * Na and Aditya, [Blog](https://www.nachen.info/itp-blog/meet-me-in-the-air), [Meet Me in the Air](https://glitch.com/~adityajain15-dating-experience)
 
 ***
 
