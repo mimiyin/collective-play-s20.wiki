@@ -1,6 +1,7 @@
 # Week 5: Pairs
    * Names, [title of blog post](url), [title of project on glitch.com](url)
    * Na and Aditya, [Blog](https://www.nachen.info/itp-blog/meet-me-in-the-air), [Meet Me in the Air](https://glitch.com/~adityajain15-dating-experience)
+* Name and Christina, [blog](http://www.cdacanay.com/itp-blog/2020/3/2/the-look), [The Look](https://glitch.com/~cp-pairing)
 
 ***
 
