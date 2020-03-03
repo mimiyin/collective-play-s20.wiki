@@ -1,5 +1,6 @@
 # Week 5: Pairs
    * Names, [title of blog post](url), [title of project on glitch.com](url)
+   * Schuyler and Bilal, [Words With Dates (Blog)](https://lazordiak.github.io/classes/collectiveplay/dating.html), [Words With Dates](https://glitch.com/edit/#!/dating---?path=public/output/script.js:1:0)
    * Na and Aditya, [Blog](https://www.nachen.info/itp-blog/meet-me-in-the-air), [Meet Me in the Air](https://glitch.com/~adityajain15-dating-experience)
 * Name and Christina, [blog](http://www.cdacanay.com/itp-blog/2020/3/2/the-look), [The Look](https://glitch.com/~cp-pairing)
 
