@@ -6,7 +6,7 @@
 * Name: Tito and Emma, [blog, ](https://blog.tirtawr.com/2020/03/color-matching/) [blog](https://emogrime.com/collective-play/color-collab), [Glitch](https://glitch.com/edit/#!/erg366-collective-play-colorsearch)
 * Dan & Zeyao, [Blog](https://dwfig-partner-breathing.glitch.me/), [Glitch](https://glitch.com/~dwfig-partner-breathing) 
 * Emily & Nok, [Duet](https://glitch.com/~duet)
-* Sylvan & Vibert, [Date](https://glitch.com/edit/#!/date-with-phone?path=public/sketch.js:128:24), [Blog](https://www.notion.so/vibertthio/Date-with-Phone-863742fddd50437bb5ec91a3f6095b9d)
+* Sylvan & Vibert, [Date](https://glitch.com/edit/#!/date-with-phone?path=public/sketch.js:128:24), [Blog](https://www.notion.so/vibertthio/Date-with-Phone-863742fddd50437bb5ec91a3f6095b9d), [Instructions](https://docs.google.com/presentation/d/12Pu19UBSrKnvYmAdM9Rs6aUojumcqb7KKrvd6G2J18g/edit?usp=sharing)
 
 ***
 
