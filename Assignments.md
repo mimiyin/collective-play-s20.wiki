@@ -5,6 +5,7 @@
 * Name and Christina, [blog](http://www.cdacanay.com/itp-blog/2020/3/2/the-look), [The Look](https://glitch.com/~cp-pairing)
 * Name: Tito and Emma, [blog, ](https://blog.tirtawr.com/2020/03/color-matching/) [blog](https://emogrime.com/collective-play/color-collab), [Glitch](https://glitch.com/edit/#!/erg366-collective-play-colorsearch)
 * Dan & Zeyao, [Blog](https://dwfig-partner-breathing.glitch.me/), [Glitch](https://glitch.com/~dwfig-partner-breathing) 
+* Emily & Nok, [Duet](https://glitch.com/~duet)
 
 ***
 
