@@ -7,7 +7,7 @@
 * Dan & Zeyao, [Blog](https://dwfig-partner-breathing.glitch.me/), [Glitch](https://glitch.com/~dwfig-partner-breathing) 
 * Emily & Nok, [Duet](https://glitch.com/~duet)
 * Sylvan & Vibert, [Date](https://glitch.com/edit/#!/date-with-phone?path=public/sketch.js:128:24) (remix the project and play on your server), [Blog](https://www.notion.so/vibertthio/Date-with-Phone-863742fddd50437bb5ec91a3f6095b9d), [Instructions](https://docs.google.com/presentation/d/12Pu19UBSrKnvYmAdM9Rs6aUojumcqb7KKrvd6G2J18g/edit?usp=sharing)
-* Ashwita & Paulami, It's a Match, [Glitch](https://glitch.com/~vanilla-simple-pear)
+* Ashwita & Paulami, (not functional) It's a Match, [Glitch](https://glitch.com/~vanilla-simple-pear)
 
 ***
 
