@@ -19,7 +19,7 @@
 1. How big is the line?
 1. Do you explicitly pass your turn to the next person? (e.g. Passing the baton in a relay race.)
 1. What kind of a line is coronavirus?
-1. Do you have to perform when it’s your turn? Are you excited to perform or does it make you anxious?
+1. Do you have to perform when it’s your turn? Are you excited or anxious about it?
 1. Were the people who won Zip Zap Zop the best players?
 1. In the code example, there is a way for you to make the system skip over someone so they don't get a turn. When would that superpower come in handy and what would you give up to prevent someone else from having their turn? 
 
