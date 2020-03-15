@@ -1,5 +1,5 @@
 # Week 6: Queues
-   * Names, [title of blog post](url), [title of project on glitch.com](url)
+   * Ashwita, Bilal, Emma, Paulami [title of blog post](url), [title of project on glitch.com](url)
 
 ***
 
