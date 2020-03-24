@@ -75,3 +75,6 @@
 ### Week 9: Self-Portraits
    * Name, [Link to blog post]()
 
+***
+### Week 9: Presentation and Play-test
+   * Name, [Link to presentation](), [Link to play-test design and instructions]()
