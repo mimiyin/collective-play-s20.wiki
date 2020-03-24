@@ -1,5 +1,5 @@
 # Week 6: Queues
-   * Ashwita, Bilal, Emma, Paulami [blog post](url), [the great shuffle](https://glitch.com/~the-great-shuffle)
+   * Ashwita, Bilal, Emma, Paulami [blog post](https://emogrime.com/collective-play/the-great-shuffle), [the great shuffle](https://glitch.com/~the-great-shuffle)
    * Tito, Sylvan, Schuyler, Aditya [TBD: eventual blogpost](https://en.wikipedia.org/wiki/Buffalo_buffalo_Buffalo_buffalo_buffalo_buffalo_Buffalo_buffalo), [Collective Drawing: USE THIS LINK](https://tirtawr-collective-playingaround.glitch.me/), [Code on glitch](https://glitch.com/edit/#!/tirtawr-collective-playingaround), [Github repo](https://github.com/tirtawr/collective-playingaround)
 * Na, Name, Nok, Zeyao [Moody Potato(glitch project)](https://glitch.com/edit/#!/moody-potato?path=README.md:13:67),[click here to play](https://moody-potato.glitch.me/input/)
 
