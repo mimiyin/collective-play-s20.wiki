@@ -1,6 +1,6 @@
 # Week 6: Queues
    * Ashwita, Bilal, Emma, Paulami [title of blog post](url), [title of project on glitch.com](url)
-   * Tito, Sylvan, Schuyler, Aditya [TBD: eventual blogpost](https://en.wikipedia.org/wiki/Buffalo_buffalo_Buffalo_buffalo_buffalo_buffalo_Buffalo_buffalo), [Collective Drawing](https://tirtawr-collective-playingaround.glitch.me/), [Code on glitch](https://glitch.com/edit/#!/tirtawr-collective-playingaround), [Github repo](https://github.com/tirtawr/collective-playingaround)
+   * Tito, Sylvan, Schuyler, Aditya [TBD: eventual blogpost](https://en.wikipedia.org/wiki/Buffalo_buffalo_Buffalo_buffalo_buffalo_buffalo_Buffalo_buffalo), [Collective Drawing: USE THIS LINK](https://tirtawr-collective-playingaround.glitch.me/), [Code on glitch](https://glitch.com/edit/#!/tirtawr-collective-playingaround), [Github repo](https://github.com/tirtawr/collective-playingaround)
 
 ***
 
