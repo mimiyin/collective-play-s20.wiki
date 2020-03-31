@@ -73,7 +73,7 @@
 
 ***
 
-### Week 9: Self-Portraits
+### Week 9: Portraits
    * Name, [Link to blog post]()
 
 ***
