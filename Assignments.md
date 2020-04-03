@@ -1,5 +1,5 @@
 # Week 7: Portraits
-   * Paulami, Na [blog post](https://drive.google.com/open?id=1FltMbpgxne7U1aELqK1hrq0yU2fjrTLI9EjZY6n979Q)
+   * Paulami, Na [Google doc link](https://drive.google.com/open?id=1FltMbpgxne7U1aELqK1hrq0yU2fjrTLI9EjZY6n979Q)
 
 ***
 
