@@ -1,3 +1,8 @@
+# Week 7: Portraits
+   * Paulami, Na [blog post](https://drive.google.com/open?id=1FltMbpgxne7U1aELqK1hrq0yU2fjrTLI9EjZY6n979Q)
+
+***
+
 # Week 6: Queues
    * Ashwita, Bilal, Emma, Paulami [blog post](https://emogrime.com/collective-play/the-great-shuffle), [the great shuffle](https://glitch.com/~the-great-shuffle)
    * Tito, Sylvan, Schuyler, Aditya [TBD: eventual blogpost](https://en.wikipedia.org/wiki/Buffalo_buffalo_Buffalo_buffalo_buffalo_buffalo_Buffalo_buffalo), [Collective Drawing: USE THIS LINK](https://tirtawr-collective-playingaround.glitch.me/), [Code on glitch](https://glitch.com/edit/#!/tirtawr-collective-playingaround), [Github repo](https://github.com/tirtawr/collective-playingaround)
