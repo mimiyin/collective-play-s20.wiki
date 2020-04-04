@@ -80,7 +80,7 @@
 
 ### Week 9: Portraits
    * Name, [Link to blog post]()
-
+* Na & Paulami, [link](https://docs.google.com/document/d/1FltMbpgxne7U1aELqK1hrq0yU2fjrTLI9EjZY6n979Q/edit?usp=sharing)
 ***
 ### Week 9: Presentation and Play-test
    * Name, [Link to presentation](), [Link to play-test design and instructions]()
