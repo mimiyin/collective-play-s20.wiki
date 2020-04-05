@@ -85,3 +85,4 @@
 ***
 ### Week 9: Presentation and Play-test
    * Name, [Link to presentation](), [Link to play-test design and instructions]()
+* Dan, Na, Schuyler, Tito, [instructions](https://docs.google.com/document/d/1t_5xwI1xmvKOP3DoOspMEsAM3O65fKKPpBWYKz6MeXI/edit?usp=sharing)
