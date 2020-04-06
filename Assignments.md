@@ -2,6 +2,7 @@
    * Name, [Link to presentation](), [Link to play-test design and instructions]()
 * Dan, Na, Schuyler, Tito, [instructions](https://docs.google.com/document/d/1t_5xwI1xmvKOP3DoOspMEsAM3O65fKKPpBWYKz6MeXI/edit?usp=sharing)
 * Aditya [Presentation and Play-test](https://docs.google.com/presentation/d/1pZsj7_KrtYRDF_VE6xW1EX9mdKtthsNsyG03pNQdFMY/edit?usp=sharing)
+* Christina, Emily, Nok, Sylvan [Play-test instructions](https://docs.google.com/document/d/1ReTlKtu6jbEbgFmKORKEAbQdmUSdlz3gCEhZQGsPtkA/edit?usp=sharing)
 
 ## Week 9: Portraits
    * Paulami, Na [Google doc link](https://drive.google.com/open?id=1FltMbpgxne7U1aELqK1hrq0yU2fjrTLI9EjZY6n979Q)
