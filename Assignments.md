@@ -7,6 +7,7 @@
 ## Week 9: Portraits
    * Paulami, Na [Google doc link](https://drive.google.com/open?id=1FltMbpgxne7U1aELqK1hrq0yU2fjrTLI9EjZY6n979Q)
    * Nok, Vibert [Google doc link](https://docs.google.com/document/d/17QxpD2Yqq_m025u7_UkuB4l_80X2ut0d9Iv_SBA_Fro/edit?usp=sharing)
+   * Schuyler, Tito [Google doc link](https://docs.google.com/document/d/1cJH99aH8v6VAwt26BSUP2sTRVZeKav_20j9OGKlQVFM/edit?usp=sharing)
 
 ***
 
