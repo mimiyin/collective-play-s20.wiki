@@ -14,6 +14,7 @@
    * Christina, Zeyao [Google doc link](https://docs.google.com/document/d/1nww7r1BnSR6nMFUpC4z3CyKLt9RPkbfU3_gfeA40CwI/edit?usp=sharing)
    * Name, Emma [Google doc link](https://docs.google.com/document/d/1KEdmOBDOXnroKEiG69lbTkC2VXNpd3UYAebkSu5AQmc/edit?usp=sharing)
    * Ashwita, Sylvan [Blog Link](http://ashwitapalekar.com/week-9-losing-the-individual-to-the-group-exercise/)
+* Daniel, Bilal [Blog link](https://www.gigglingeye.com/portraits/)
 ***
 
 # Week 6: Queues
@@ -88,5 +89,4 @@
    * Ashwita, [Absurd Converstaion - Irony](https://wp.nyu.edu/ashwitapalekar/2020/02/04/absurd-conversation-about-being-two-faced/), [Seasons in P5.js](https://tin-song-mtcc9l73z.glitch.me/)
    * Emily, [There Are Others With Your Name](https://github.com/emilydidthis/collective-play-2020/blob/master/There%20Are%20Other%20People%20With%20Your%20Name.md), [Waves Sketch](https://waves-sketch.glitch.me/)
    * Paulami, [Art-fairs-&-absurdity](https://github.com/Paulami/SPRING-2020-ITP/blob/3ab052a3d9ae79efd0eb5d6ab0ea40c24b414eb7/Collective%20Play/art%20&%20absurdity.md), [haiku-sketch](https://glitch.com/~the-silly-haiku-generator)
-
 
