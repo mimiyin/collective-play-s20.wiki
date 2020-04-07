@@ -11,6 +11,7 @@
    * Nok, Vibert [Google doc link](https://docs.google.com/document/d/17QxpD2Yqq_m025u7_UkuB4l_80X2ut0d9Iv_SBA_Fro/edit?usp=sharing)
    * Schuyler, Tito [Google doc link](https://docs.google.com/document/d/1cJH99aH8v6VAwt26BSUP2sTRVZeKav_20j9OGKlQVFM/edit?usp=sharing)
 * Christina, Zeyao [Google doc link](https://docs.google.com/document/d/1nww7r1BnSR6nMFUpC4z3CyKLt9RPkbfU3_gfeA40CwI/edit?usp=sharing)
+   * Name, Emma [Google doc link] (https://docs.google.com/document/d/1KEdmOBDOXnroKEiG69lbTkC2VXNpd3UYAebkSu5AQmc/edit?usp=sharing)
 ***
 
 # Week 6: Queues
