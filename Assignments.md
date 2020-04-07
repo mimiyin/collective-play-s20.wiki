@@ -5,6 +5,7 @@
 * Christina, Emily, Nok, Sylvan [Play-test instructions](https://docs.google.com/document/d/1ReTlKtu6jbEbgFmKORKEAbQdmUSdlz3gCEhZQGsPtkA/edit?usp=sharing)
 * Vibert, [Chorus (Play Test)](https://docs.google.com/document/d/18tZpL0AB9yVVSckU9Lcph_aUMWHeBmaBmuUG5lWkAtA/edit?usp=sharing)
 * Zeyao, Emma, Name [Collective gesture pictionary](https://docs.google.com/document/d/1qZSy69g8Xb-f_I1iTi_Y50xfPRab5HfvxhL6-N4rqlM/edit?usp=sharing)
+* Paulami, Ashwita [Play Testing Instructions](https://docs.google.com/document/d/1X0SjjIXOFJ-Xuof1UOfu0sRceDN-Zm1O-bvCgufwMiQ/edit?usp=sharing)
 
 ## Week 9: Portraits
    * Paulami, Na [Google doc link](https://drive.google.com/open?id=1FltMbpgxne7U1aELqK1hrq0yU2fjrTLI9EjZY6n979Q)
