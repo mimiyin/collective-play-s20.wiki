@@ -1,5 +1,6 @@
 ## Week 10: Play-test 
    * Names, [Link to play-test design and instructions]()
+   * Aditya, [The Johari Window](http://142.93.2.154/), (Instructions are shown to all players once they enter their names), I would need about 7 players and 15 minutes to conduct one round
 
 ***
 
