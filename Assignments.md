@@ -2,6 +2,7 @@
    * Names, [Link to play-test design and instructions]()
    * Aditya, [The Johari Window](http://142.93.2.154/), (Instructions are shown to all players once they enter their names), I would need about 7 players, excluding myself, and 15 minutes to conduct one round
 * Zeyao, Emma, Name, [Hi strangers](https://glitch.com/~hi-strangers) - We need at least 5 players for our game. For the instruction, please check out in ReadMe file.
+* Dan, Na, Schuyler, Tito [playtest2](https://docs.google.com/document/d/1t_5xwI1xmvKOP3DoOspMEsAM3O65fKKPpBWYKz6MeXI/edit?usp=sharing) 
 
 ***
 
