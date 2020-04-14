@@ -5,6 +5,7 @@
 * Dan, Na, Schuyler, Tito [playtest2](https://docs.google.com/document/d/1t_5xwI1xmvKOP3DoOspMEsAM3O65fKKPpBWYKz6MeXI/edit?usp=sharing) 
 * Bilal [Elections 2020](https://github.com/bsehgol/collectiveplay/blob/master/README.md)
 * Ashwita, Paulami [playtest](https://docs.google.com/document/d/1X0SjjIXOFJ-Xuof1UOfu0sRceDN-Zm1O-bvCgufwMiQ/edit?usp=sharing)
+* Christina, Emily, Nok, Sylvan, [Up and Up](https://upandup.glitch.me/), Instructions on the Read.Me
 
 ***
 
