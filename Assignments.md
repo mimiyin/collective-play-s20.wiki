@@ -4,6 +4,7 @@
 * Zeyao, Emma, Name, [Hi strangers](https://glitch.com/~hi-strangers) - We need at least 5 players for our game. For the instruction, please check out in ReadMe file.
 * Dan, Na, Schuyler, Tito [playtest2](https://docs.google.com/document/d/1t_5xwI1xmvKOP3DoOspMEsAM3O65fKKPpBWYKz6MeXI/edit?usp=sharing) 
 * Bilal [Elections 2020](https://github.com/bsehgol/collectiveplay/blob/master/README.md)
+* Ashwita, Paulami [] (https://docs.google.com/document/d/1X0SjjIXOFJ-Xuof1UOfu0sRceDN-Zm1O-bvCgufwMiQ/edit?usp=sharing)
 
 ***
 
