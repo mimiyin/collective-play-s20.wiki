@@ -1,5 +1,6 @@
 ## Week 11: Final Play-test
    * Names, [Link to play-test design and instructions]()
+   * Bilal, [Elections Debate] (https://github.com/bsehgol/collectiveplay/blob/master/README.md)
    * Christina, Emily, Nok, Sylvan, [Up and Up](https://upandup.glitch.me/), 8 players max
    * Vibert, [Puppet Queue (advanced)](https://puppet-queue.glitch.me/), instructions.
    * Dan, Na, Schuyler, Tito [A Conversation](http://a-conversation.glitch.me/user/)
