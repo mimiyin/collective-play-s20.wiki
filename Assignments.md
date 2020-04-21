@@ -1,6 +1,7 @@
 ## Week 11: Final Play-test
    * Names, [Link to play-test design and instructions]()
    * Christina, Emily, Nok, Sylvan, [Up and Up](https://upandup.glitch.me/), 8 players max
+   * Vibert, [Puppet Queue (advanced)](https://puppet-queue.glitch.me/), instructions.
 
 ***
 
