@@ -3,7 +3,7 @@
    * Christina, Emily, Nok, Sylvan, [Up and Up](https://upandup.glitch.me/), 8 players max
    * Vibert, [Puppet Queue (advanced)](https://puppet-queue.glitch.me/), instructions.
    * Dan, Na, Schuyler, Tito [A Conversation](http://a-conversation.glitch.me/user/)
-   * Aditya, [The Johari Window](http://142.93.2.154/)
+   * Aditya, [The Johari Window](http://johari.xyz/)
    * Paulami, Ashwita [Confession Game](https://docs.google.com/document/d/e/2PACX-1vTSuJhocuDVk9WYfZdyO_tdqJnnDToqNC37VhPIFCwYa5fSPHp35xgsTC7usJaiSJHkmHhJ-38xUFfX/pub?urp=gmail_link)
    * Name, Zeyao, Emma [Hi Stranger](https://hi-stranger.glitch.me/)
 
@@ -13,7 +13,7 @@
 
 ## Week 10: Play-test 
    * Names, [Link to play-test design and instructions]()
-   * Aditya, [The Johari Window](http://142.93.2.154/), (Instructions are shown to all players once they enter their names), I would need about 7 players, excluding myself, and 15 minutes to conduct one round
+   * Aditya, [The Johari Window](http://johari.xyz/), (Instructions are shown to all players once they enter their names), I would need about 7 players, excluding myself, and 15 minutes to conduct one round
 * Zeyao, Emma, Name, [Hi strangers](https://glitch.com/~hi-strangers) - We need at least 5 players for our game. For the instruction, please check out in ReadMe file.
 * Dan, Na, Schuyler, Tito [playtest2](https://docs.google.com/document/d/1t_5xwI1xmvKOP3DoOspMEsAM3O65fKKPpBWYKz6MeXI/edit?usp=sharing) 
 * Bilal [Elections 2020](https://github.com/bsehgol/collectiveplay/blob/master/README.md)
