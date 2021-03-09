@@ -6,7 +6,7 @@
 
 1. Do you ever stop planning your decisions and make decisions truly in the moment?
 
-1. Are there external conditions that make it easier to come to a consensus? Just because it's the logical thing to do? (e.g. Long corridors. Doorways.)
+1. Can you solve the problem of "being perceived?"
 
 Design how you want people to be physically in relation to each other? How are they communicating? (Direct contact? Contact through a 3rd object? Eyes? Sound? Extra-Sensory-Perception?)
  
