@@ -20,3 +20,5 @@ Is complete equality in a relationship achievable? Desirable? How would you meas
 1. As a challenge. Can we type the same thing? Can we draw the same thing? Can we press at the same time? Can we choose the same thing? Can we tilt to the same angle?
 
 2. And as feedback or evidence of what happened during the interaction. Did we draw together? Did we type the same thing? Did we press at the same time? Did we choose the same thing? Did we tilt to the same angle?
+
+Take a closer look at these examples for [how to collect movement data from your phone sensors](https://github.com/mimiyin/collective-play-s21#data-you-could-send).
